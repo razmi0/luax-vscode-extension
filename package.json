@@ -1,0 +1,35 @@
+{
+    "repository": "",
+    "name": "luax",
+    "displayName": "luax",
+    "description": "",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "^1.103.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "contributes": {
+        "languages": [
+            {
+                "id": "luax",
+                "aliases": [
+                    "Luax",
+                    "luax"
+                ],
+                "extensions": [
+                    ".luax"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "luax",
+                "scopeName": "source.luax",
+                "path": "./syntaxes/luax.tmLanguage.json"
+            }
+        ]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "scopeName": "source.luax",
+    "patterns": [
+        { "include": "source.lua" },
+        {
+            "name": "meta.tag.luax",
+            "begin": "<([a-zA-Z][a-zA-Z0-9]*)>",
+            "beginCaptures": {
+                "1": { "name": "entity.name.tag.luax" }
+            },
+            "end": "</\\1>",
+            "patterns": [{ "match": "\\{[^}]+\\}", "name": "meta.embedded.lua" }]
+        }
+    ]
+}
